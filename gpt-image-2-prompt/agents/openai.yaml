@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPT Image 2 提示词助手"
+  short_description: "基于案例索引生成电商图与分镜图提示词"
+  default_prompt: "根据我的图片需求，检索相关案例模式并生成可直接用于 GPT Image 2 的结构化提示词。"
